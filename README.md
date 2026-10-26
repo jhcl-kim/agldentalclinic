@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AGL Dental Point Clinic
 
 This is a basic PHP and MySQL web app for AGL Dental Point Clinic. Patients can browse dental services and book appointments, while clinic staff can manage bookings and day-to-day clinic information.
@@ -136,3 +137,6 @@ Keep `.env` private. Do not publish it or put passwords, API keys, or OAuth secr
 - `agl_dental.sql` - Database structure and imported records.
 - `agl_dental_schema_only.sql` - Database structure without seeded records.
 - `index.php` - Public clinic home page.
+=======
+# agldentalclinic
+>>>>>>> d207865921b0ecf7d6c85b60da0e6cb7928cc06f
