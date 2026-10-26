@@ -1,0 +1,17 @@
+{
+    "name": "agl-dental/booking-system",
+    "description": "AGL Dental Point Clinic — Automated Booking System",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.9",
+        "google/apiclient": "^2.15"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist"
+    },
+    "autoload": {
+        "psr-4": {}
+    }
+}
