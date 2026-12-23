@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # AGL Dental Point Clinic
 
 This is a basic PHP and MySQL web app for AGL Dental Point Clinic. Patients can browse dental services and book appointments, while clinic staff can manage bookings and day-to-day clinic information.
