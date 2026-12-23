@@ -2,6 +2,8 @@
 
 This is a basic PHP and MySQL web app for AGL Dental Point Clinic. Patients can browse dental services and book appointments, while clinic staff can manage bookings and day-to-day clinic information.
 
+[Visit Test Site](https://agldentalclinic.liveblog365.com/)
+
 ## WHAT THIS WEB-APP DOES
 
 - Shows clinic services, patient reviews, clinic information, and frequently asked questions on the public home page.
@@ -15,11 +17,11 @@ This is a basic PHP and MySQL web app for AGL Dental Point Clinic. Patients can 
 
 ## it is built with
 
-- PHP 8.0 or later
+- PHP 8.3
 - MySQL or MariaDB
 - HTML, CSS, and JavaScript
 - Composer libraries for email and Google sign-in
-- Xendit for online payment
+- Xendit 
 
 
 
@@ -28,7 +30,7 @@ This is a basic PHP and MySQL web app for AGL Dental Point Clinic. Patients can 
 ### Requirements
 
 - XAMPP with Apache and MySQL enabled
-- PHP 8.0 or later
+- PHP 8.3 or later
 - Composer
 - PHP extensions for PDO MySQL and cURL
 
@@ -137,5 +139,4 @@ Keep `.env` private. Do not publish it or put passwords, API keys, or OAuth secr
 - `agl_dental_schema_only.sql` - Database structure without seeded records.
 - `index.php` - Public clinic home page.
 =======
-# agldentalclinic
->>>>>>> d207865921b0ecf7d6c85b60da0e6cb7928cc06f
+
