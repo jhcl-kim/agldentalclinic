@@ -2,7 +2,7 @@
 
 This is a basic PHP and MySQL web app for AGL Dental Point Clinic. Patients can browse dental services and book appointments, while clinic staff can manage bookings and day-to-day clinic information.
 
-[Visit Test Site](https://agldentalclinic.liveblog365.com/)
+[Visit Test Site at agldentalclinic.liveblog365.com](https://agldentalclinic.liveblog365.com/)
 
 ## WHAT THIS WEB-APP DOES
 
