@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+
+agl_dental.sql
+assets/img/uploads/
+vendor/
+
+*.log
+.vscode/
+.idea/
